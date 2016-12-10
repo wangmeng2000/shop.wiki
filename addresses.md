@@ -17,7 +17,7 @@ GET /api/v1/addresses
             "id":1,
             "customer_id":"",
             "type": "",
-            " mobile_number":"18740356446",
+            "mobile_number":"18740356446",
             "detailed_address":"XXX",
             "is_default":"",
             "created_at": "",
